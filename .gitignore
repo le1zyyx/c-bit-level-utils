@@ -1,0 +1,17 @@
+# OS artifacts
+.DS_Store
+
+# Build outputs
+build/
+*.o
+*.out
+*.exe
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Local workspace
+PROJECT_STATE.md
+.opencode/
